@@ -17,7 +17,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 13 contributions on 4 active days. Longest streak 2 days, 3 stars, 6 followers, 3 years on GitHub. Languages: JavaScript 57%, HTML 31%, CSS 11%, SCSS 1%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 15 contributions on 4 active days. Longest streak 2 days, 3 stars, 6 followers, 3 years on GitHub. Languages: JavaScript 57%, HTML 31%, CSS 11%, SCSS 1%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
@@ -40,9 +40,9 @@
   <sub>JavaScript</sub>
 - `TAB 02` **[Belajar-Web-Ku](https://github.com/Khansaaufarafiqi/Belajar-Web-Ku)**  
   <sub>HTML · ★ 1</sub>
-- `TAB 03` **[Bootstrap](https://github.com/Khansaaufarafiqi/Bootstrap)**  
-  <sub>HTML · ★ 1</sub>
-- `TAB 04` **[rust-from-zero](https://github.com/Khansaaufarafiqi/rust-from-zero)** · the compiler yells, i listen. mostly  
+- `TAB 03` **[rust-from-zero](https://github.com/Khansaaufarafiqi/rust-from-zero)** · the compiler yells, i listen. mostly  
+- `TAB 04` **[SaksiLokasi-Final](https://github.com/Khansaaufarafiqi/SaksiLokasi-Final)**  
+  <sub>JavaScript</sub>
 
 <p align="center">
 <picture>
