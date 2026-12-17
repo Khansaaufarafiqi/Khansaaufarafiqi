@@ -1,13 +1,10 @@
-CURRENTLY FOCUSING ON SKD
+## Halo, aku [Nama] 👋
+Mahasiswa / developer yang suka bikin aplikasi web.
 
+- 🔭 Sedang mengerjakan: [nama proyek]
+- 🌱 Sedang belajar: [teknologi]
+- 📫 Kontak: [email]
 
-- 👋 Hi, I’m @Khansaaufarafiqi
-- 👀 I’m interested in web desainer
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-
-<!---
-Khansaaufarafiqi/Khansaaufarafiqi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Tools
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
