@@ -12,6 +12,9 @@
 
 **Currently hyperfocused on:** Wrestling with the borrow checker while learning Rust 🦀, and leveling up my JavaScript one mini project at a time.
 
+### Tools
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 #### Signal
 
 <p align="center">
